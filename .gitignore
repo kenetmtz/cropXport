@@ -1,0 +1,9 @@
+.DS_Store
+
+*.app
+
+build/
+.build/
+DerivedData/
+
+.env
